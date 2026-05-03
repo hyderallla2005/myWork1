@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">test2</string>
+    <string name="text_composable">Text Composable</string>
+    <string name="Dis">Displays text and follows the recommended Material Design guidelines</string>
+</resources>
